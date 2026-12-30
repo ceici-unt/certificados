@@ -1,3 +1,2570 @@
 {
- "CIV26-PU1-7K3M": {"nombre":"Ullilén Chávez Diego Jesús","tipo":"Certificado de reconocimiento","motivo":"1.er puesto - Concurso de Puentes Metálicos, equipo Inka Bridge","fecha":"Diciembre de 2026"}
+ "CIV26-P-XFJWP": {
+  "nombre": "Alfaro Angeles Carlos Raul",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-QKBZ3": {
+  "nombre": "Amaya Florian Alexander David",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-VY8KQ": {
+  "nombre": "Arana Rivera Julio Moisés",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-XAXH7": {
+  "nombre": "Atoche Silva Miguel Angel",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-6357D": {
+  "nombre": "Cardenas Hidalgo María Fernanda",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-UBDW5": {
+  "nombre": "Carpio Rinaldi Roy Smith",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-XJY6M": {
+  "nombre": "Castagnola Izquierdo Jessica",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-HQRY8": {
+  "nombre": "Castillo Caballero Mariano Santiago",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-AAX8Q": {
+  "nombre": "Castillo Jave Rubén Antimo",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-C67D3": {
+  "nombre": "Chicchón Tirado Victor Daniel",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-AD4XN": {
+  "nombre": "Cruz Reyna Heider Xavier",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-TQFWA": {
+  "nombre": "Díaz Díaz Marcio Leandro",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-YAJMC": {
+  "nombre": "Galvez Rodriguez Wilson Antonio",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-HEC3T": {
+  "nombre": "Gerónimo Riveros Maicol Anderson",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-9VR6R": {
+  "nombre": "Guevara Sandoval Lariza Marisol",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-BM7FS": {
+  "nombre": "Huaripata Roncal Juan Emmanuel",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-8FWV9": {
+  "nombre": "Huaycho Pérez Wilder Esteban",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-8KUDJ": {
+  "nombre": "Huayta Tisnado Sleyter Rayan",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-RUNFX": {
+  "nombre": "León Vasquez Luis Fernando",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-4H7JJ": {
+  "nombre": "Mondragón Ordoñez Kevin De Alessandro",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-WU7PZ": {
+  "nombre": "Palma Sandoval Juan Henry",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-6Y473": {
+  "nombre": "Paredes Llerena Samantha Elizabeth",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-4UUK5": {
+  "nombre": "Peralta Riquez Fiorella Alessandra",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-DWUBQ": {
+  "nombre": "Pretel Bobadilla Eduardo Junior",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-P2JZ6": {
+  "nombre": "Prieto Davila Edwin Francescoli",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-2GV6U": {
+  "nombre": "Quilcate Quispe Jimena Valeria",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-CJ2G6": {
+  "nombre": "Quispe Vargas Carlos Fabian",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-XYJBT": {
+  "nombre": "Ramirez Ramirez Jeampier Vidal",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-75FYG": {
+  "nombre": "Revilla Vega Gyan Carlos",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-ADHDB": {
+  "nombre": "Robalino Esquivel Nicole Kristhell",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-73WAM": {
+  "nombre": "Rodriguez Guevara Victor Juan",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-C3249": {
+  "nombre": "Rodriguez Vera Cristian Joel",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-U5DJF": {
+  "nombre": "Rodríguez Calderón Moisés Gabriel Alejandro",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-VGTQ5": {
+  "nombre": "Rodríguez Guevara Jeremy Bayron",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-29667": {
+  "nombre": "Rojas Alarcon Cesar Omar",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-UBHNE": {
+  "nombre": "Rosales Paredes Jairo Daniel",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-PNHVG": {
+  "nombre": "Rosas Alfaro Jenyffer",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-8NRVT": {
+  "nombre": "Ruiz Lopez Yanela Denisse",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-ENDXE": {
+  "nombre": "Sandoval Aliaga Kevin Omar",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-5DK6Y": {
+  "nombre": "Sánchez Llerena César Valentín",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-QQQ4V": {
+  "nombre": "Sevillano Haro Johanan Alejandro",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-B3TAU": {
+  "nombre": "Trujillo Polo Jhonatan Saul",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-VTAJY": {
+  "nombre": "Ullilen Chávez Diego Jesús",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-T2MTD": {
+  "nombre": "Urtecho Bazan Gianmarco",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-MHPUY": {
+  "nombre": "Vasquez De la Cruz Carlos Eduardo",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-GEG2Y": {
+  "nombre": "Velásquez Guerrero Edgar Ricardo",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-ZJWK9": {
+  "nombre": "Vera Rivadeneira Carlos Giampierre",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-ST2MZ": {
+  "nombre": "Vera Santos Jhoan Alexander",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-RWUDF": {
+  "nombre": "Villalobos Sandoval Alinson Efrain",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-N6YT5": {
+  "nombre": "Zavaleta Aguilar Albert Richarson",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-6RP4X": {
+  "nombre": "Acuña Rojas Julio Abel",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-RGTN8": {
+  "nombre": "Alayo Sifuentes Dalery Nicoll",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-CR8YC": {
+  "nombre": "Asto Cabrera Erick Jhon Maicol",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-KJVDG": {
+  "nombre": "Becerra Ventura Katerin Nicol",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-PTYZZ": {
+  "nombre": "Cardenas Argomedo Bledis Amed",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-JAPRM": {
+  "nombre": "Cedrón Chávez Jose Carlos",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-AZBZA": {
+  "nombre": "Champi Sanja Maycol Piero",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-U5USV": {
+  "nombre": "De La Cruz Pascual José Alessandro",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-VZ2PC": {
+  "nombre": "Escalante Chávez Yahaira Leonora",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-XJ6ND": {
+  "nombre": "Facundo Saldaña Angel Martin",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-GDCM3": {
+  "nombre": "Goicochea Vigo Gianfranco Atenagores",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-BSKBK": {
+  "nombre": "Grados Flores Jeyson Leandro",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-R2TTN": {
+  "nombre": "Guevara Carrasco Emanuel Fabian",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-FM83G": {
+  "nombre": "Hernandez Geronimo Nilso Isidio",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-WBPNE": {
+  "nombre": "Lucas Delgado Sebastian",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-VQNZY": {
+  "nombre": "Luis De La Cruz Elver Roger",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-KHGFP": {
+  "nombre": "Paredes Henriquez Ivan Ronaldinho",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-RM4RV": {
+  "nombre": "Parimango Bazán Alex Deivi",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-Z9URR": {
+  "nombre": "Paucar Guerra Junior Rafael",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-7WQPP": {
+  "nombre": "Polo Perez Ayender",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-ZKVH5": {
+  "nombre": "Quiroz Gamarra José Miguel",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-243V6": {
+  "nombre": "Rodriguez Huertas Diego Fabricio",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-D5EDG": {
+  "nombre": "Rosas Chávez Diego Alexis",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-TSENJ": {
+  "nombre": "Salirrosas Gutierrez William Alexander",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-4SEZC": {
+  "nombre": "Saucedo Cerquin Yojen Emanuel",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-QDFDU": {
+  "nombre": "Solano Avila Eler Yharel",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-UAKTY": {
+  "nombre": "Teran Revilla Carlos Eduardo",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-UGJXT": {
+  "nombre": "Toribio Armas Diego Bill",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-MUQKN": {
+  "nombre": "Torres Sánchez Darwin Stalin",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-2NV2M": {
+  "nombre": "Uriol Guevara Flavio Mauricio",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-GM6W4": {
+  "nombre": "Varas Broca Natali del Pilar",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-M5ZHQ": {
+  "nombre": "Venturo Zarate Anderson Elky",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-NWZXX": {
+  "nombre": "Zavaleta Dionicio Eder Marlon",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-Z6PPT": {
+  "nombre": "Altamirano Barrantes María Fernanda",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-56DTT": {
+  "nombre": "Angulo Tufinio Ricardo Alexander",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-DSNA6": {
+  "nombre": "Araujo Ruiz Jheison Valentino",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-5TWE2": {
+  "nombre": "Burgos Montenegro Cristhofer Jesús",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-JWARH": {
+  "nombre": "Carrasco Lalangui Renzo Georkael",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-33YWP": {
+  "nombre": "Casas Yupanqui Jhonadir Gustavo",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-FMRP7": {
+  "nombre": "Castañeda Mariños Israel",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-EZ568": {
+  "nombre": "Cárdenas Ñontol Eduardo Isaac",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-YGX39": {
+  "nombre": "Chávez Quevedo Dayron Leonel",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-93EC6": {
+  "nombre": "Chuquiruna Leiva Victor André",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-KPH65": {
+  "nombre": "Gamboa Echevarría Darío Andrés",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-7MQQ2": {
+  "nombre": "Gamboa Portocarrero Miguel Alejandro",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-M7PYG": {
+  "nombre": "Guevara Castillo José Manuel",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-DGCPG": {
+  "nombre": "Huaylla Riveros Jeiser Jesiel",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-N2NEP": {
+  "nombre": "Jimenez Rodriguez Tracy Haydee",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-5FMZR": {
+  "nombre": "León Moreno Ángel Joaquín",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-HVUPW": {
+  "nombre": "Maldonado Cruz Luis Diego",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-GW7P4": {
+  "nombre": "Marky Zegarra Jair Edinson",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-RXAWU": {
+  "nombre": "Matallana Sánchez Jorge Maximo",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-N493Y": {
+  "nombre": "Milla Landivar Hector Alejandro",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-K6ZZD": {
+  "nombre": "Morales Lopez Hector Fabrizzio",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-PCSHM": {
+  "nombre": "Orbegoso Acevedo Jesus Alberto",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-JB3KG": {
+  "nombre": "Peche Epiquen Eduar Maycol",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-A75KX": {
+  "nombre": "Reyes Horna Ricardo Enrique",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-TMQUH": {
+  "nombre": "Rodríguez León José Gianfranco",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-7BYUP": {
+  "nombre": "Sanchez Loyaga Luis Styp",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-7EMD3": {
+  "nombre": "Tantaquispe Villanueva Haiko Esteban Dylan",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-AS2HZ": {
+  "nombre": "Tapia Del Aguila Sebastian Antonio",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-RDTUH": {
+  "nombre": "Tirado Parihuaman Renzo del Piero",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-AQPBD": {
+  "nombre": "Vilca Valverde Robert Javier",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-BASKH": {
+  "nombre": "Yarleque Chauca Diego Paul",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-ABXQC": {
+  "nombre": "Asencios Aznarán Elkjaer Herless Rubén",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-A4K3Z": {
+  "nombre": "Aurora Marquina Jordan Smith",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-A7ARH": {
+  "nombre": "Barrientos Cardoza Abigail Mercedes",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-GKFQF": {
+  "nombre": "Burgos Gil Omar Smith",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-TZGRS": {
+  "nombre": "Caballero Correa Luis Eduardo",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-DEDHA": {
+  "nombre": "Cacho Aguirre Pamela Brigith",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-XENJ3": {
+  "nombre": "Carmona Jara Sergio Sebastian",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-SGWJQ": {
+  "nombre": "Castro Linares Royer Jared",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-2ST5J": {
+  "nombre": "Chanta Torres Frannk Charles",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-F43ZM": {
+  "nombre": "Chávez Aredo César Gerardo",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-ET8F3": {
+  "nombre": "Cruz Diaz Anyelo Leonardo",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-DM33G": {
+  "nombre": "Cruzado Hilario Christian Arturo",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-ZZT4P": {
+  "nombre": "Diaz Carbajal Diego Gregorio",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-JZJRA": {
+  "nombre": "Díaz Velezmoro Luisa Camila",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-T5NMB": {
+  "nombre": "Felix Mora Jheampier",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-27RES": {
+  "nombre": "Fernández Altamirano Cristhian Jesús",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-JYHJ9": {
+  "nombre": "Flores Miñano Sandro Manuel",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-EJQ89": {
+  "nombre": "Flores Seminario Ismael Sebastián",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-M2HK3": {
+  "nombre": "Guzman Hidalgo Jean Piere",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-AJV95": {
+  "nombre": "Huaman Flores Miguel Angel",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-PTPQQ": {
+  "nombre": "Iparraguirre Jiménez Juan Pablo",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-HPKFV": {
+  "nombre": "La Rosa Neyra Jorge Gabriel",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-2XMKW": {
+  "nombre": "Mendoza Cabrera Juan Berardo",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-R2RET": {
+  "nombre": "Mendoza Estrada Jonatan David",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-24E9W": {
+  "nombre": "Méndez Inca Neider Wilson",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-CZT9Z": {
+  "nombre": "Ponce Lingán Piero Eduardo",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-HCPDQ": {
+  "nombre": "Quiroz Carbajal Pablo Erickson",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-SQNG5": {
+  "nombre": "Quispe Camacho José Carlos",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-6P8ND": {
+  "nombre": "Quispe Cotrina Gerson Arold",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-88GYV": {
+  "nombre": "Rengifo Lopez Sheilla Nicol",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-WMV8J": {
+  "nombre": "Reyes Bobadilla Alexander Honadir",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-Z2ZHW": {
+  "nombre": "Riojas Cisneros Diego Samuel",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-FSX66": {
+  "nombre": "Rodriguez Diaz Axel Piero",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-UQNPU": {
+  "nombre": "Rodriguez Vera Carlos Manuel",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-MS25C": {
+  "nombre": "Rodríguez Rodríguez José Daniel",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-S7UQT": {
+  "nombre": "Rodríguez Sánchez Jheferson Aldair",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-CEHBN": {
+  "nombre": "Tapia Benites Franco Rodrigo",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-S2AG9": {
+  "nombre": "Tomas Salinas Fredy Daniel",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-B7E4P": {
+  "nombre": "Vasquez Huañap Camila De Los Angeles",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-GZEPY": {
+  "nombre": "Zavala Ruiz Juan Diego",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-32BX9": {
+  "nombre": "Alcántara Araujo Alejandro Oxalc",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-9YPHQ": {
+  "nombre": "Arenas Sigueñas Johan Jeremi",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-3FNJ6": {
+  "nombre": "Asmat Chimbor Alejandro",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-K9PQ4": {
+  "nombre": "Baltazar Aguilar Malcolm Edinson",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-MU7AF": {
+  "nombre": "Baltodano Caipo Luigie Alessandro",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-M9SKV": {
+  "nombre": "Bardales Caiguaray Carlos Miguel Angel",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-3R3WE": {
+  "nombre": "Briceño Peña Maycol",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-W337U": {
+  "nombre": "Briceño Sanchez Cristofer Edwin",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-PYMGS": {
+  "nombre": "Caruajulca Leiva Jhan Marcos",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-54W3C": {
+  "nombre": "Chacon Alayo Ibethsy Ciclaly",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-VMXVJ": {
+  "nombre": "Duclos Vargas Walter Stalyn",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-HT7WE": {
+  "nombre": "Escobar Roldan Diego del Piero",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-37UWC": {
+  "nombre": "Flores Otiniano Manuel Alexander",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-V9TBS": {
+  "nombre": "Flores Seminario Eduardo",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-UPSS2": {
+  "nombre": "Florian Pimenten Harry Ricardo",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-Z24HW": {
+  "nombre": "Garcia Ramos Carlos Antonio",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-UNM8J": {
+  "nombre": "Goicochea Díaz Maicol Gabriel",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-4VMCT": {
+  "nombre": "Gonzales Huaccha Octavio Eduardo David",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-GVMXY": {
+  "nombre": "Huaylla Hancco Mayte Dayana",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-WM5DM": {
+  "nombre": "Juarez Rosales Sebastian Alberto",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-EWRFE": {
+  "nombre": "Marquina Vera Emerson Manuel",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-CD6SX": {
+  "nombre": "Maximiliano Ramos Robert Anderson",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-FTXE6": {
+  "nombre": "Mendoza Contreras Jairo Gustavo Rodrigo",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-WS9M3": {
+  "nombre": "Mines Cabanillas Yan Marco",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-A3BM5": {
+  "nombre": "Pereda Salinas Angshely Fiorella",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-HCGDZ": {
+  "nombre": "Ponce Castillo Jheferson Eduardo",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-PE4F8": {
+  "nombre": "Quiroz Vasquez Wildor Guiseppe",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-66F7A": {
+  "nombre": "Rodriguez Silva William",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-64VJC": {
+  "nombre": "Rodriguez Valderrama Diego Fabritzio",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-9TV9C": {
+  "nombre": "Romero Vasquez Anthony Michell",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-HNDHA": {
+  "nombre": "Rondo Ponce Nelson Darwin",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-C2UFR": {
+  "nombre": "Rosales Gordillo Hector Fabyan",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-ZEB9J": {
+  "nombre": "Sanchez Jaico Jovanny Azucena",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-7DQS5": {
+  "nombre": "Sanchez Minchola José Alejandro",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-UCW9U": {
+  "nombre": "Tarrillo Lujan Paulo",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-S8XH5": {
+  "nombre": "Terrones Cordova Juan Raúl",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-A3K69": {
+  "nombre": "Vereau Jacobo Alexis Gerardo",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-G2TDN": {
+  "nombre": "Vilca Cruz Julio Manuel",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-CKS84": {
+  "nombre": "Villacorta Zavaleta Edinson Jesus",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-6Z5SV": {
+  "nombre": "Yarita Ascate Luis Kazuki",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-P3SWE": {
+  "nombre": "Yupanqui Carranza Frissi Yareli",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-BC37V": {
+  "nombre": "Zavaleta Gutiérrez Jhonatan Alexander",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-DWBE7": {
+  "nombre": "Alama Rodriguez Rubén Santiago",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-SFHCE": {
+  "nombre": "Alvarez Rodriguez Xiomara Lizbeth",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-S953M": {
+  "nombre": "Aznaran Yong Cielo Yamileth",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-9SHU2": {
+  "nombre": "Álvarez Pinillos Ingrid Yarumi",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-CMC55": {
+  "nombre": "Bacilio Agreda Wilson Jesus",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-5A3QA": {
+  "nombre": "Cabada Angulo Sebastian Alonso",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-9GRJS": {
+  "nombre": "Carbajal Vallejos David Fernando",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-RFU7F": {
+  "nombre": "Caruapoma Layza Jhanira",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-BX2BD": {
+  "nombre": "Cristian Josué Gómez Chilcon",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-444UQ": {
+  "nombre": "Diaz Yamunaqué Arnie Aron",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-WD54V": {
+  "nombre": "Geronimo Reyes Diego Alexander",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-SX84Y": {
+  "nombre": "Gil Castillo Rodrigo Alexis",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-UEU6H": {
+  "nombre": "Guerra Yupanqui Diego Vagner",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-U7CK6": {
+  "nombre": "Jara Benites Joel Alonso",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-6E2FN": {
+  "nombre": "Lopez Cruz Luis Fernando",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-T2SSN": {
+  "nombre": "López Coronado Juan Carlos",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-NX4ZE": {
+  "nombre": "Mallqui Corbera Patrick Sebastián",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-GDCXV": {
+  "nombre": "Medina Chavez Alejandro",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-AGM7J": {
+  "nombre": "Medina Garcia Luis Alberto",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-MY6FW": {
+  "nombre": "Morales Pérez Adrián Stefano",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-QFD3R": {
+  "nombre": "Moreno Figueroa José Luis",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-SEDRP": {
+  "nombre": "Moreno Ruiz Matias",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-G83V9": {
+  "nombre": "Mostacero Guerrero Aldo Rafael",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-RU9MS": {
+  "nombre": "Nizama Monsefú Cristian Antonio",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-K66BJ": {
+  "nombre": "Nontol Soto Karlita Belen",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-F6PJU": {
+  "nombre": "Obeso Arrelucea Andre",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-5ZRKU": {
+  "nombre": "Orozco Cunya Rosita Claribel",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-2VG5D": {
+  "nombre": "Pedemonte Salirrosas Jaime Carlos Antonio",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-2PV6G": {
+  "nombre": "Polo Guerra Aracelli Sarai",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-SYWCP": {
+  "nombre": "Ramirez Gil Erika Judith",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-AD4H4": {
+  "nombre": "Ramos Marquina Luis Keyber",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-8WVRU": {
+  "nombre": "Rengifo Villacorta Jesús Alexander",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-EFXWT": {
+  "nombre": "Reyes Diestra Renzo Matías",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-KVHRN": {
+  "nombre": "Ríos Blas Eduard Andre",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-K3GCR": {
+  "nombre": "Rojas Carranza Anabelle Scarlet",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-S4JHG": {
+  "nombre": "Sary Valderrama Alexander Jesús",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-BB7CJ": {
+  "nombre": "Sánchez Vaella Paula Fabiana",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-B9X8D": {
+  "nombre": "Sebastian Casiano Marely Brigthi",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-PKDTB": {
+  "nombre": "Segura Salirrosas Maria Angela",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-C44BV": {
+  "nombre": "Serruto Aquino Luis Angel",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-CTK5H": {
+  "nombre": "Siccha Samana Roxana Candelaria",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-GPQFH": {
+  "nombre": "Tamayo Bocanegra Carlos Manuel",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-KRHB9": {
+  "nombre": "Tandaypan Baltazar Jean Piere Manuel",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-YXGDE": {
+  "nombre": "Toribio Mauricio Juan Diego Fabrizio",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-VT9PY": {
+  "nombre": "Valderrama Orbegozo José Miguel",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-6XFZ6": {
+  "nombre": "Valentin Perez Jorge Fernando",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-HCHMP": {
+  "nombre": "Valer Vega Jaime Mathias",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-W4GKG": {
+  "nombre": "Valverde Marreros Jhelmon Milton",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-9WWHF": {
+  "nombre": "Vargas Zavaleta Luis Jeferson",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-SQNJQ": {
+  "nombre": "Vera García Jherfy",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-WX4FK": {
+  "nombre": "Villa Poemape Adrian",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-QVB64": {
+  "nombre": "Villanueva Perez Francoise Caleb Esvan",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-85Z32": {
+  "nombre": "Jimenez Vasquez Mario Angel",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-7MRG5": {
+  "nombre": "Palacios Luna Alexander",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-HCTS4": {
+  "nombre": "Quijano Mejia Rodrigo Alonso",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-PJH57": {
+  "nombre": "Rodas Andia Elvis",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-P2J5W": {
+  "nombre": "Rodriguez Rodriguez David Jesus",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-PYQ9T": {
+  "nombre": "Silva Veramendi Aldair Braylin",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-NU7BZ": {
+  "nombre": "Silva Veramendi Ray Elit",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-XRVVS": {
+  "nombre": "Torres Raymundo Esmeralda",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-Q82QT": {
+  "nombre": "Ynoñan Naquiche Benjamin",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-XVH7C": {
+  "nombre": "Zapata Preciado Marcial Aldair",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-TQM24": {
+  "nombre": "Diaz Galvez Priscila Yamilet",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-P-V4KK5": {
+  "nombre": "Fernández Medina Diego",
+  "tipo": "Certificado de participación",
+  "motivo": "Participación en la Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-ZZPE7": {
+  "nombre": "Aznaran Yong Cielo Yamileth",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso Desafío de la Losa, equipo Concreto Team",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-FH7UA": {
+  "nombre": "Carbajal Vallejos David Fernando",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso Desafío de la Losa, equipo Concreto Team",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-TPDYK": {
+  "nombre": "Jara Benites Joel Alonso",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso Desafío de la Losa, equipo Concreto Team",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-P5HUJ": {
+  "nombre": "Mostacero Guerrero Aldo Rafael",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso Desafío de la Losa, equipo Concreto Team",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-7SY3K": {
+  "nombre": "Orozco Cunya Rosita Claribel",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso Desafío de la Losa, equipo Concreto Team",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-NTD4D": {
+  "nombre": "Reyes Diestra Renzo Matías",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso Desafío de la Losa, equipo Concreto Team",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-EN99D": {
+  "nombre": "Sebastian Casiano Marely Brigthi",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso Desafío de la Losa, equipo Concreto Team",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-8BX8P": {
+  "nombre": "Segura Salirrosas Maria Angela",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso Desafío de la Losa, equipo Concreto Team",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-JU2FD": {
+  "nombre": "Diaz Galvez Priscila Yamilet",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso de Rotura de Probetas, equipo Hormiguitas",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-BKQQ2": {
+  "nombre": "Fernández Medina Diego",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso de Rotura de Probetas, equipo Hormiguitas",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-7P9AZ": {
+  "nombre": "Amaya Florian Alexander David",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso de Puentes Metálicos, equipo Inka Bridge",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-M37FA": {
+  "nombre": "León Vasquez Luis Fernando",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso de Puentes Metálicos, equipo Inka Bridge",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-W76AA": {
+  "nombre": "Ramirez Ramirez Jeampier Vidal",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso de Puentes Metálicos, equipo Inka Bridge",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-AMU8Q": {
+  "nombre": "Sandoval Aliaga Kevin Omar",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso de Puentes Metálicos, equipo Inka Bridge",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-AMUMS": {
+  "nombre": "Ullilen Chávez Diego Jesús",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso de Puentes Metálicos, equipo Inka Bridge",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-SBH5E": {
+  "nombre": "Chacon Alayo Ibethsy Ciclaly",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso de Ponencias y Conocimientos, equipo Nanotech",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-7XG4U": {
+  "nombre": "Huaylla Hancco Mayte Dayana",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso de Ponencias y Conocimientos, equipo Nanotech",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-PYDFS": {
+  "nombre": "Rodriguez Silva William",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso de Ponencias y Conocimientos, equipo Nanotech",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-73D9D": {
+  "nombre": "Villacorta Zavaleta Edinson Jesus",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso de Ponencias y Conocimientos, equipo Nanotech",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-EPEG5": {
+  "nombre": "Yupanqui Carranza Frissi Yareli",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso de Ponencias y Conocimientos, equipo Nanotech",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-FTED3": {
+  "nombre": "Zavaleta Gutiérrez Jhonatan Alexander",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso de Ponencias y Conocimientos, equipo Nanotech",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-426ET": {
+  "nombre": "Maldonado Cruz Luis Diego",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso BIM Competition, equipo GDIIC Development Engineering",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-7Q5JX": {
+  "nombre": "Palma Sandoval Juan Henry",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso BIM Competition, equipo GDIIC Development Engineering",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-CXMN5": {
+  "nombre": "Pretel Bobadilla Eduardo Junior",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso BIM Competition, equipo GDIIC Development Engineering",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-8YSJW": {
+  "nombre": "Rosas Alfaro Jenyffer",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso BIM Competition, equipo GDIIC Development Engineering",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-M7UJQ": {
+  "nombre": "Sandoval Aliaga Kevin Omar",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso BIM Competition, equipo GDIIC Development Engineering",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-R93NF": {
+  "nombre": "Burgos Montenegro Cristhofer Jesús",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso de Canal Hidráulico",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-AF2E8": {
+  "nombre": "Chaupe Baca Reyli Anderson",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso de Canal Hidráulico",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-R4S8H": {
+  "nombre": "Luis De La Cruz Elver Roger",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso de Canal Hidráulico",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-ZWX6Z": {
+  "nombre": "Matallana Sánchez Jorge Maximo",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso de Canal Hidráulico",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-JPG48": {
+  "nombre": "Rodríguez Calderon Richard Harold",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso de Canal Hidráulico",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-48XT7": {
+  "nombre": "Tapia Del Aguila Sebastian Antonio",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso de Canal Hidráulico",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-UHKX8": {
+  "nombre": "Ramirez Ramirez Jeampier Vidal",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Torneo de Billar, equipo Infinity Pool",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-R85PE": {
+  "nombre": "Sandoval Aliaga Kevin Omar",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Torneo de Billar, equipo Infinity Pool",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-R5DJ8": {
+  "nombre": "Flores Seminario Ismael Sebastián",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Torneo de Fall Guys",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-Z36CM": {
+  "nombre": "Benel Lozada Roycer Audit",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Torneo de Left 4 Dead 2, equipo Team Spirit",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-8JFRC": {
+  "nombre": "Blas Huaman Fabrizio Victor",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Torneo de Left 4 Dead 2, equipo Team Spirit",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-EYNK9": {
+  "nombre": "Chavez Hernández Juan Diego",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Torneo de Left 4 Dead 2, equipo Team Spirit",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-HDUAK": {
+  "nombre": "Giovannetti Liñan Adrian Estephano",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Torneo de Left 4 Dead 2, equipo Team Spirit",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-785CR": {
+  "nombre": "Rabines Saavedra Fabrizio",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Torneo de Left 4 Dead 2, equipo Team Spirit",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-BTPAH": {
+  "nombre": "Carpio Rinaldi Roy Smith",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Torneo de Rocket League, equipo Escuadrón Capibara",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-NKC8U": {
+  "nombre": "Díaz Díaz Marcio Leandro",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Torneo de Rocket League, equipo Escuadrón Capibara",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-DQFA9": {
+  "nombre": "Alayo Sifuentes Dalery Nicoll",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Torneo de Paintball No Paintball, equipo Se les moja la canoa",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-CB7NV": {
+  "nombre": "Champi Sanja Maycol Piero",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Torneo de Paintball No Paintball, equipo Se les moja la canoa",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-5VRWA": {
+  "nombre": "Rodriguez Huertas Diego Fabricio",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Torneo de Paintball No Paintball, equipo Se les moja la canoa",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-3YDVC": {
+  "nombre": "Teran Revilla Carlos Eduardo",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Torneo de Paintball No Paintball, equipo Se les moja la canoa",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-89YMV": {
+  "nombre": "Angulo Tufinio Ricardo Alexander",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Campeonato de Fútbol, equipo Los meros del huerto",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-TT4AN": {
+  "nombre": "Carrasco Lalangui Renzo Georkael",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Campeonato de Fútbol, equipo Los meros del huerto",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-KF77V": {
+  "nombre": "Gamboa Echevarría Darío Andrés",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Campeonato de Fútbol, equipo Los meros del huerto",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-34RTA": {
+  "nombre": "Gamboa Portocarrero Miguel Alejandro",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Campeonato de Fútbol, equipo Los meros del huerto",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-8ZE7D": {
+  "nombre": "Marky Zegarra Jair Edinson",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Campeonato de Fútbol, equipo Los meros del huerto",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-2QVRM": {
+  "nombre": "Matallana Sánchez Jorge Maximo",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Campeonato de Fútbol, equipo Los meros del huerto",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-494UJ": {
+  "nombre": "Milla Landivar Hector Alejandro",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Campeonato de Fútbol, equipo Los meros del huerto",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-ZC7K4": {
+  "nombre": "Sanchez Loyaga Luis Styp",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Campeonato de Fútbol, equipo Los meros del huerto",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-UFHWQ": {
+  "nombre": "Tantaquispe Villanueva Haiko Esteban Dylan",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Campeonato de Fútbol, equipo Los meros del huerto",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-3NQRM": {
+  "nombre": "Vereau Jacobo Alexis Gerardo",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Campeonato de Fútbol, equipo Los meros del huerto",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-D38HZ": {
+  "nombre": "Bardales Caiguaray Carlos Miguel Angel",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso de Ajedrez Humano",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-3ERX7": {
+  "nombre": "Benites Alvarado Yefer Moises",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso de Ajedrez Humano",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-48Z39": {
+  "nombre": "Cabrera Cruz Miguel Angel",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso de Ajedrez Humano",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-F5BF8": {
+  "nombre": "Caruajulca Leiva Jhan Marcos",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso de Ajedrez Humano",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-D85HK": {
+  "nombre": "Duclos Vargas Walter Stalyn",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso de Ajedrez Humano",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-R5JYV": {
+  "nombre": "Garcia Ramos Carlos Antonio",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso de Ajedrez Humano",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-27SRV": {
+  "nombre": "Goicochea Díaz Maicol Gabriel",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso de Ajedrez Humano",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-2WR96": {
+  "nombre": "Gonzales Huaccha Octavio Eduardo David",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso de Ajedrez Humano",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-DQ2B4": {
+  "nombre": "Huaylla Hancco Mayte Dayana",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso de Ajedrez Humano",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-SYBB2": {
+  "nombre": "Rodriguez Silva William",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso de Ajedrez Humano",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-CZ6Q6": {
+  "nombre": "Rodriguez Valderrama Diego Fabritzio",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso de Ajedrez Humano",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-2T8NE": {
+  "nombre": "Sanchez Jaico Jovanny Azucena",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso de Ajedrez Humano",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-GUCNJ": {
+  "nombre": "Sanchez Minchola José Alejandro",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso de Ajedrez Humano",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-MBTHX": {
+  "nombre": "Tarrillo Lujan Paulo",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso de Ajedrez Humano",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-UQ77F": {
+  "nombre": "Terrones Cordova Juan Raúl",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso de Ajedrez Humano",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-VJS7D": {
+  "nombre": "Vilca Cruz Julio Manuel",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso de Ajedrez Humano",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-MEFHG": {
+  "nombre": "Florian Pimenten Harry Ricardo",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Mister - Concurso Miss y Mister",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-DQN8R": {
+  "nombre": "Huaylla Hancco Mayte Dayana",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Miss - Concurso Miss y Mister",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-G-VGDFG": {
+  "nombre": "Rodriguez Guevara Victor Juan",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "1.er puesto - Concurso de Talentos, equipo \"Los Vaguens\"",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-C-7XZZV": {
+  "nombre": "Becerra Ventura Katerin Nicol",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Jefa de visitas y responsabilidad - Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-C-3VRHA": {
+  "nombre": "Cardenas Argomedo Bledis Amed",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Jefe de fiestas y tonos - Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-C-Q4VU5": {
+  "nombre": "Cardenas Hidalgo María Fernanda",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Jefa de comunicaciones y relaciones institucionales - Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-C-R7KNT": {
+  "nombre": "Carrasco Lalangui Renzo Georkael",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Jefe de talleres y foros - Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-C-PJN8N": {
+  "nombre": "Castañeda Mariños Israel",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Jefe deportivo - Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-C-KA6ZN": {
+  "nombre": "Chacon Alayo Ibethsy Ciclaly",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Jefa sociocultural - Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-C-4P2TX": {
+  "nombre": "Champi Sanja Maycol Piero",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Jefe recreativo - Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-C-C2MCU": {
+  "nombre": "Chicchón Tirado Victor Daniel",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Jefe de planificación, puntajes y premiaciones - Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-C-7VUS6": {
+  "nombre": "Cruz Diaz Anyelo Leonardo",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Jefe de ponencias - Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-C-NRQCP": {
+  "nombre": "Felix Mora Jheampier",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Jefe de logística - Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-C-WCDK5": {
+  "nombre": "Grados Flores Jeyson Leandro",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Jefe de finanzas y presupuesto - Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-C-UKKRE": {
+  "nombre": "Huaylla Hancco Mayte Dayana",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Jefa de prensa y material en vivo - Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-C-DQT43": {
+  "nombre": "Méndez Inca Neider Wilson",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Jefe ceremonial, musical, moderación y proyección - Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-C-233S3": {
+  "nombre": "Pereda Salinas Angshely Fiorella",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Jefa de publicidad y contenido - Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-C-YSYMG": {
+  "nombre": "Rengifo Lopez Sheilla Nicol",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Jefa de calidad y decoración - Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-C-DRA57": {
+  "nombre": "Rodríguez León José Gianfranco",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Jefe académico - Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-C-H7WWU": {
+  "nombre": "Tapia Del Aguila Sebastian Antonio",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Jefe de diseño y marketing - Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-C-DMT9T": {
+  "nombre": "Ullilen Chávez Diego Jesús",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Jefe de documentación, asistencia y soporte - Semana de Ingeniería Civil 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-N-588QN": {
+  "nombre": "Aspilcueta Valderrama Leónidas Martín",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Ponente - \"De estudiante a empresario: construye tu carrera desde la universidad\", 25 de noviembre de 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-N-WRN2X": {
+  "nombre": "Florian Paredes Jhoice Fernanda",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Ponente - \"Gestión en ingeniería civil para expedientes técnicos\", 23 de noviembre de 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-N-N66GA": {
+  "nombre": "Jacinto Armas José Johanzon",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Ponente - \"Fiscalización de la cadena de valor de los hidrocarburos líquidos en nuestro país\", 26 de noviembre de 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-N-73ZRU": {
+  "nombre": "Jaldín Larraín Jorge Luis",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Ponente - \"Diseño de mezclas de hormigón con System Dynamics\", 23 de noviembre de 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-N-5GUDH": {
+  "nombre": "López Alguiar Ismael",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Ponente - \"Saneamiento de inmuebles para proyectos inmobiliarios\", 23 de noviembre de 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-N-M4U53": {
+  "nombre": "Rivera Meza Lilimar",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Ponente - \"Innovación en la construcción: tecnología, datos e IA en obra\", 23 de noviembre de 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-N-5ZHYF": {
+  "nombre": "Usquiano Maldonado Cesar Andre",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Ponente - \"Capítulos estudiantiles, semilleros de liderazgo y desarrollo profesional\", 23 de noviembre de 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-N-JM8ZQ": {
+  "nombre": "Vargas Cárdenas Carlos",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Expositor del Taller \"Lean Construction: Variabilidad\", 24 de noviembre de 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-N-XKYR2": {
+  "nombre": "Veiga Taiana Paula",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Ponente - \"Proyecto estructural sismorresistente: terremotos emblemáticos y buenas prácticas constructivas, ABNT NBR 15421:2023, edificios altos y análisis lineales y no lineales con el software ETABS\", 24 de noviembre de 2026",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-E-A6YKW": {
+  "nombre": "720 BIM",
+  "tipo": "Certificado de participación",
+  "motivo": "Empresa expositora - IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-E-M4U53": {
+  "nombre": "ACI UNT",
+  "tipo": "Certificado de participación",
+  "motivo": "Institución expositora - IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-E-5ZHYF": {
+  "nombre": "ACIMAT",
+  "tipo": "Certificado de participación",
+  "motivo": "Institución expositora - IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-E-8MNW4": {
+  "nombre": "Aire Simbal",
+  "tipo": "Certificado de participación",
+  "motivo": "Empresa expositora - IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-E-GHW3S": {
+  "nombre": "Arquitectura Esencial",
+  "tipo": "Certificado de participación",
+  "motivo": "Empresa expositora - IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-E-EHPVF": {
+  "nombre": "Artcast Construction Company",
+  "tipo": "Certificado de participación",
+  "motivo": "Empresa expositora - IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-E-6WSST": {
+  "nombre": "BELARRI",
+  "tipo": "Certificado de participación",
+  "motivo": "Empresa expositora - IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-E-8PDTK": {
+  "nombre": "CAPCI Perú",
+  "tipo": "Certificado de participación",
+  "motivo": "Empresa expositora - IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-E-89FCQ": {
+  "nombre": "CEIPRO LATAM",
+  "tipo": "Certificado de participación",
+  "motivo": "Empresa expositora - IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-E-Q4TMX": {
+  "nombre": "CHAVIMOCHIC",
+  "tipo": "Certificado de participación",
+  "motivo": "Institución expositora - IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-E-UWAGV": {
+  "nombre": "CHEMA",
+  "tipo": "Certificado de participación",
+  "motivo": "Empresa expositora - IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-E-A9YMQ": {
+  "nombre": "CMC Ingeniería y Proyectos",
+  "tipo": "Certificado de participación",
+  "motivo": "Empresa expositora - IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-E-WRG79": {
+  "nombre": "Gestiónate Professional",
+  "tipo": "Certificado de participación",
+  "motivo": "Empresa expositora - IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-E-73ZRU": {
+  "nombre": "IESIR UNT",
+  "tipo": "Certificado de participación",
+  "motivo": "Institución expositora - IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-E-STJ4A": {
+  "nombre": "IMCOP Group",
+  "tipo": "Certificado de participación",
+  "motivo": "Empresa expositora - IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-E-9GBCH": {
+  "nombre": "INGEMAT",
+  "tipo": "Certificado de participación",
+  "motivo": "Empresa expositora - IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-E-KQ3X4": {
+  "nombre": "Inmobiliaria Emanuel",
+  "tipo": "Certificado de participación",
+  "motivo": "Empresa expositora - IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-E-8Y5RS": {
+  "nombre": "KEVMAR EVENTOS",
+  "tipo": "Certificado de participación",
+  "motivo": "Empresa expositora - IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-E-3D4EU": {
+  "nombre": "MAV PROYECTOS",
+  "tipo": "Certificado de participación",
+  "motivo": "Empresa expositora - IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-E-DNWCU": {
+  "nombre": "MAZER Ingenieros",
+  "tipo": "Certificado de participación",
+  "motivo": "Empresa expositora - IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-E-XQ8ZK": {
+  "nombre": "Pacasmayo",
+  "tipo": "Certificado de participación",
+  "motivo": "Empresa expositora - IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-E-5GUDH": {
+  "nombre": "PMI Norte Perú",
+  "tipo": "Certificado de participación",
+  "motivo": "Institución expositora - IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-E-HZ7CH": {
+  "nombre": "PRONABEC",
+  "tipo": "Certificado de participación",
+  "motivo": "Institución expositora - IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-E-R9ZE2": {
+  "nombre": "Retrofit",
+  "tipo": "Certificado de participación",
+  "motivo": "Empresa expositora - IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-E-2GV6U": {
+  "nombre": "SEDIPRO UNT",
+  "tipo": "Certificado de participación",
+  "motivo": "Institución expositora - IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-E-54WFS": {
+  "nombre": "SENCICO",
+  "tipo": "Certificado de participación",
+  "motivo": "Institución expositora - IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-E-BDNQK": {
+  "nombre": "Técnicas CP",
+  "tipo": "Certificado de participación",
+  "motivo": "Empresa expositora - IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-E-HMAST": {
+  "nombre": "UK VIVENTIAL",
+  "tipo": "Certificado de participación",
+  "motivo": "Empresa expositora - IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-S-CEZPE": {
+  "nombre": "Arrieta Beltrán Leslie Estefani",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Responsable del stand de BELARRI - IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-S-NMJN8": {
+  "nombre": "Arteaga Castañeda Julio Cesar",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Responsable del stand de Artcast Construction Company - IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-S-FZ7BM": {
+  "nombre": "Avila Arqueros Natanael Miller",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Responsable del stand de IMCOP Group - IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-S-8VC7C": {
+  "nombre": "Bertolli Aldo",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Responsable del stand de Pacasmayo - IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-S-V98CC": {
+  "nombre": "Chavez Vergara Carlos",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Responsable del stand de CAPCI Perú - IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-S-US4XB": {
+  "nombre": "Flores Villanueva Javier Michael",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Responsable del stand de Arquitectura Esencial - IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-S-D8GFS": {
+  "nombre": "Gago Gamboa Angela",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Responsable del stand de Gestiónate Professional - IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-S-38D2Z": {
+  "nombre": "Gallardo Murga Lois David",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Responsable del stand de INGEMAT - IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-S-6FYJK": {
+  "nombre": "Jaramillo Baanante Carlos",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Responsable del stand de CHEMA - IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-S-SVM25": {
+  "nombre": "Martell Ortiz Juan Carlos",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Responsable del stand de CMC Ingeniería y Proyectos - IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-S-3NYFG": {
+  "nombre": "Reyna Baldeón Denis Alain",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Responsable del stand de Técnicas CP - IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-S-TJHSC": {
+  "nombre": "Sernaqué Walter",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Responsable del stand de IMCOP Group - IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-S-3ZQ82": {
+  "nombre": "Valverde Santos Leonardo",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Responsable del stand de IMCOP Group - IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-S-86X39": {
+  "nombre": "Zevallos Esquivel Mario César",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Responsable del stand de MAZER Ingenieros - IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-X-9GBAU": {
+  "nombre": "Araujo Ruiz Jheison Valentino",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Voluntario - Comisión Organizadora de la IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-X-JV2AP": {
+  "nombre": "Ávila Evangelista César Javier",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Voluntario - Comisión Organizadora de la IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-X-5VQG5": {
+  "nombre": "Becerra Ventura Katerin Nicol",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Voluntaria - Comisión Organizadora de la IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-X-MKEQG": {
+  "nombre": "Cardenas Hidalgo María Fernanda",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Cooperación institucional - Comisión Organizadora de la IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-X-TPQ3J": {
+  "nombre": "Chacon Alayo Ibethsy Ciclaly",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Voluntaria - Comisión Organizadora de la IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-X-VDE5H": {
+  "nombre": "Champi Sanja Maycol Piero",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Co director general - Comisión Organizadora de la IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-X-A57E9": {
+  "nombre": "Chaupe Baca Reyli Anderson",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Voluntario - Comisión Organizadora de la IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-X-DNMMP": {
+  "nombre": "Chicchón Tirado Victor Daniel",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Presidente del CEICI UNT - Comisión Organizadora de la IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-X-WAVTS": {
+  "nombre": "Flores Otiniano Manuel Alexander",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Voluntario - Comisión Organizadora de la IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-X-BRCEC": {
+  "nombre": "Goicochea Díaz Maicol Gabriel",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Voluntario - Comisión Organizadora de la IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-X-PKRRK": {
+  "nombre": "Goicochea Vigo Gianfranco Atenagores",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Voluntario - Comisión Organizadora de la IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-X-TTK7Q": {
+  "nombre": "Grados Flores Jeyson Leandro",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Voluntario - Comisión Organizadora de la IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-X-EAQCY": {
+  "nombre": "Huaccha Paredes Wendy Jasmin",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Voluntaria - Comisión Organizadora de la IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-X-YVPKT": {
+  "nombre": "Huaylla Hancco Mayte Dayana",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Voluntaria - Comisión Organizadora de la IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-X-RTH5E": {
+  "nombre": "Mines Cabanillas Yan Marco",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Voluntario - Comisión Organizadora de la IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-X-W56JZ": {
+  "nombre": "Peralta Riquez Fiorella Alessandra",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Voluntaria - Comisión Organizadora de la IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-X-NCZPE": {
+  "nombre": "Pereda Salinas Angshely Fiorella",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Voluntaria - Comisión Organizadora de la IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-X-6P7PT": {
+  "nombre": "Quiroz Gamarra José Miguel",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Director general - Comisión Organizadora de la IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-X-KBMUU": {
+  "nombre": "Rengifo Lopez Sheilla Nicol",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Voluntaria - Comisión Organizadora de la IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-X-QTJKP": {
+  "nombre": "Rodriguez Huertas Diego Fabricio",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Voluntario - Comisión Organizadora de la IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-X-VE569": {
+  "nombre": "Sanchez Minchola José Alejandro",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Voluntario - Comisión Organizadora de la IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-X-33C82": {
+  "nombre": "Sánchez Llerena César Valentín",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Voluntario - Comisión Organizadora de la IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-X-US6HJ": {
+  "nombre": "Tapia Del Aguila Sebastian Antonio",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Voluntario - Comisión Organizadora de la IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ },
+ "CIV26-X-JXVC4": {
+  "nombre": "Teran Revilla Carlos Eduardo",
+  "tipo": "Certificado de reconocimiento",
+  "motivo": "Voluntario - Comisión Organizadora de la IX Xpo Construic",
+  "fecha": "Diciembre de 2026"
+ }
 }
